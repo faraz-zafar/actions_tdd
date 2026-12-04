@@ -6,6 +6,7 @@ name: Run Python Tests and Deploy Docs
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
 
 # Add permissions for the workflow to write to GitHub Pages
 permissions:
