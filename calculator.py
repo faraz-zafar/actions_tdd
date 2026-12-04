@@ -1,6 +1,5 @@
 # calculator.py
 import numpy
-import numpy
 # anything
 
 
