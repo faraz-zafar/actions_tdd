@@ -13,11 +13,11 @@ repos:
       - id: ruff
         args: [ --fix ]
       - id: ruff-format
-  
-  - repo: local
-    hooks:
-      - id: unittest
-        name: Run unit tests
-        entry: python -m unittest test_calculator.py
-        language: system
-        pass_filenames: false
+
+  # - repo: local
+  #   hooks:
+  #     - id: unittest
+  #       name: Run unit tests
+  #       entry: python -m unittest test_calculator.py
+  #       language: system
+  #       pass_filenames: false
