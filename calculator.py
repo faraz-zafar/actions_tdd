@@ -4,7 +4,7 @@ import numpy
 class Calculator:
     """A simple calculator class."""
 
-    def add(self, a, b):
+    def add(self, a,   b):
         """Return the sum of a and b."""
         return a + b
 
