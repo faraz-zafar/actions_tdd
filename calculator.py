@@ -1,5 +1,5 @@
 # calculator.py
-import os
+import numpy
 
 class Calculator:
     """A simple calculator class."""
